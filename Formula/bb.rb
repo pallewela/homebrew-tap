@@ -1,28 +1,28 @@
 class Bb < Formula
   desc "Work with Bitbucket Cloud from the command line, gh-style"
   homepage "https://github.com/pallewela/bb"
-  version "0.2.14"
+  version "0.2.15"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/pallewela/bb/releases/download/v#{version}/bb-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "c924635909726d15cd7c524b41c2c5588cc0a5a5f2a83bfbf2278374d9216e6d"
+      sha256 "5e6687e443194228604c8e19229c2009d4588e02a3bbd828bf804bf64edf2eed"
     end
     on_intel do
       url "https://github.com/pallewela/bb/releases/download/v#{version}/bb-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "e8f4cc3ce4db6f0c5274e18eb311a38f63f9cf6c9e5415a2fb0a58ec559e1884"
+      sha256 "d947b90ef1a9d8f9d7680fd40408ff5a4123b209adef40f66c36ad706c4323e9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/pallewela/bb/releases/download/v#{version}/bb-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5f7a9d31cc90dc3bb2a838ae7556ed595f959f69f1e608b79593b78af86ad399"
+      sha256 "ff869e3d695dfd7976555aaebe0cad9fecb84be6e4733e0b657dd8be6362535d"
     end
     on_intel do
       url "https://github.com/pallewela/bb/releases/download/v#{version}/bb-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5b97c46fcbe7363610fa7e54478f9499361737d759053994a27c8311dd3c7ee9"
+      sha256 "330e7115879993cdb766c661163ab2420240d6d5001d1245e622cf498b83a44f"
     end
   end
 
